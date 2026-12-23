@@ -1,0 +1,11 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "medusa-poppy",
+  "description": "Serve Personal Agent Protocol (Poppy 1.0) discovery (/.well-known/poppy.json) and RFC 9728 OAuth protected-resource metadata from Medusa v2 middleware.",
+  "excludeFolders": [".github", "consumer", "dist", "scripts", "tests"],
+  "rules": [
+    "Spread poppy(options) into defineMiddlewares({ routes: [...] }) in src/api/middlewares.ts, and never put secrets in PoppyOptions.",
+    "Have wildcard auth or redirect middlewares call next() on /.well-known/*, because Medusa reorders middleware routes internally.",
+    "Forward /.well-known/* from your reverse proxy to Medusa with the original Host header intact."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "types": ["node"],
+    "rewriteRelativeImportExtensions": true,
+    "paths": {
+      "medusa-poppy": ["./src/index.ts"],
+      "poppy-core": ["../../packages/poppy-core/src/index.ts"]
+    },
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true
+  },
+  "include": ["src", "tests", "scripts"]
+}
